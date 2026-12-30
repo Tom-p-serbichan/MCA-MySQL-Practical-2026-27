@@ -97,3 +97,5 @@ SELECT * FROM TrainingPrograms;
 
 -- Display all student registrations
 SELECT * FROM Registrations;
+
+
